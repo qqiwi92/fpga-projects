@@ -1,0 +1,12 @@
+{
+  "vhdl.formatter": "default",
+  "files.associations": {
+    "*.vhd": "vhdl"
+  },
+  "digital-ide.prj.vivado.install": "",
+  "digital-ide.simulator": "ghdl",
+  "digital-ide.sim.top": "tb_counter",
+  "digital-ide.sim.wave": "sim/tb_counter.vcd",
+  "digital-ide.sim.cmd": "ghdl -r tb_counter --vcd=${wave} --stop-time=300ns",
+  "digital-ide.prj.vivado.enabled": false
+}

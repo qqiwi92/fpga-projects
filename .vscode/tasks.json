@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Analyze VHDL",
+      "type": "shell",
+      "command": "ghdl -a src/*.vhd",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Elaborate",
+      "type": "shell",
+      "command": "ghdl -e tb_counter",
+      "dependsOn": "Analyze VHDL"
+    },
+    {
+      "label": "Run Simulation",
+      "type": "shell",
+      "command": "ghdl -r tb_counter --vcd=sim/tb_counter.vcd --stop-time=300ns",
+      "dependsOn": "Elaborate"
+    },
+    {
+      "label": "View Waveform",
+      "type": "shell",
+      "command": "gtkwave sim/tb_counter.vcd",
+      "dependsOn": "Run Simulation"
+    },
+    {
+      "label": "Simulate (All)",
+      "dependsOrder": "sequence",
+      "dependsOn": ["Analyze VHDL", "Elaborate", "Run Simulation", "View Waveform"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
