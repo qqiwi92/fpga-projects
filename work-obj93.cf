@@ -1,7 +1,7 @@
 v 4
-file . "src/tb_trs.vhd" "794c850cec33a8aa46acf04895cf7fe299046c49" "20251109140357.359":
-  entity tb_trs at 1( 0) + 0 on 13;
-  architecture sim of tb_trs at 7( 74) + 0 on 14;
-file . "src/trs.vhd" "62ca96ccb803b0eee9a60c09f66138024345a66d" "20251109140357.352":
-  entity trs at 1( 0) + 0 on 11;
-  architecture behav of trs at 14( 257) + 0 on 12;
+file . "src/tb_jk_trigger.vhd" "3ec8ff1365ea299c96855acc3c6451953d3c2c75" "20251110115746.506":
+  entity tb_jk_trigger at 1( 0) + 0 on 13;
+  architecture sim of tb_jk_trigger at 7( 81) + 0 on 14;
+file . "src/jk_trigger.vhd" "c6cd06ac39b19b1323b7a2843bd05d7f3da712cf" "20251110115746.499":
+  entity jk_trigger at 1( 0) + 0 on 11;
+  architecture behavioral of jk_trigger at 15( 235) + 0 on 12;
